@@ -10,8 +10,8 @@ https://ncdn-y-vmedia-w1.teamcloud.am/vmediavod/Alabalanica_1.mp4/index.m3u8?tok
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/grig3693-lgtm/film-logos/main/alabalanica.jpg", Ալաբալանիցա 2
 https://ncdn-y-vmedia-w1.teamcloud.am/vmediavod/Alabalanica_2.mp4/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vYXBpLmZhc3R0di5hbS9hcGkvYXV0aC9nb29nbGUvY2FsbGJhY2siLCJpYXQiOjE3NDExMDIxNjQsIm5iZiI6MTc0MTEwMjE2NSwianRpIjoib2xRQWNRaVVBdEg1V2piWCIsInN1YiI6IjExOTg5IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyIsImRldmljZV9pbmZvIjp7ImJyYW5kIjoiV2ViIEJyb3dzZXIiLCJhcHBfdmVyc2lvbiI6IjEuMC4wIiwiZGF0YSI6eyJicm93c2VyX25hbWUiOiJXZWIgQnJvd3NlciIsImVuZ2luZV9uYW1lIjoiIiwiZW5naW5lX3ZlcnNpb24iOiIiLCJmdWxsX2Jyb3dzZXJfdmVyc2lvbiI6IiIsIm1vYmlsZV9tb2RlbCI6IiIsIm1vYmlsZV92ZW5kb3IiOiIifSwiZGV2aWNlX3R5cGUiOiIiLCJtb2RlbCI6IldlYiBCcm93c2VyIiwic3lzdGVtX25hbWUiOiJXZWIgQnJvd3NlciIsInN5c3RlbV92ZXJzaW9uIjoiIiwidW5pcXVlX2lkIjoiIn19.8GYCTBl8VKVIHjigQ8vHkG_b16d4LHY4f3qMHJkOedA
 
-#EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/1/MOVIE/125/thumbnail_THUMBNAIL.jpg?etag=02b27be85352e262aefce309c24f2507", Անահիտ
-https://cdn.kinodaran.com/MEDIA/1/MOVIE/125/10383/v2/STREAM/DASH/playlist.mpd
+#EXTINF:-1 tvg-logo="https://ttv2.teamcloud.am/static/vod-data/vod-files/5935/poster.jpg", Անահիտ
+http://ttv-vb1.teamcloud.am/edgevod/_definst_/smil:his3/Movies/SHARM/Sharm_Anahit.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/3/MOVIE/410/thumbnail_THUMBNAIL.jpg", Անավարտ թռիչք
 https://cdn.kinodaran.com/MEDIA/3/MOVIE/410/10873/STREAM/HLS/playlist.m3u8
@@ -52,8 +52,8 @@ https://cdn.kinodaran.com/MEDIA/10/MOVIE/569/11187/v1/STREAM/DASH/playlist.mpd
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/26/TV_SHOW/695/thumbnail_THUMBNAIL.jpg", Բախտաբեր
 https://rumble.com/hls-vod/6GjWJitH1IU/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/3/MOVIE/1096/thumbnail_THUMBNAIL.jpg", Բախտի տերը
-https://rumble.com/hls-vod/ucFUk7J6M2E/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ttv2.teamcloud.am/static/vod-data/vod-files/5955/poster.jpg", Բախտի տերը
+http://ttv-vb1.teamcloud.am/edgevod/_definst_/smil:his3/Movies/SHARM/Sharm_BaxtiTer.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/44/MOVIE/1043/thumbnail_THUMBNAIL.jpg", Բարի օր
 https://rumble.com/hls-vod/F-SiMKfq9KE/playlist.m3u8
@@ -112,8 +112,8 @@ https://rumble.com/hls-vod/7ECdwLm1frQ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/grig3693-lgtm/film-logos/main/tamzara.jpeg", Թամզարա
 https://rumble.com/hls-vod/WOI-4onfEFw/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/3/MOVIE/1098/thumbnail_THUMBNAIL.jpg", Թանկարժեք տղաները
-https://rumble.com/hls-vod/gfMqm_jGfGQ/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ttv2.teamcloud.am/static/vod-data/vod-files/5956/poster.jpg", Թանկարժեք տղաները
+http://ttv-vb1.teamcloud.am/edgevod/_definst_/smil:his3/Movies/SHARM/Sharm_TankarjeqTxaner.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/1/MOVIE/298/thumbnail_THUMBNAIL.jpg", Թևանիկ
 https://rumble.com/hls-vod/3mhYr8h2oiU/playlist.m3u8
@@ -271,6 +271,9 @@ https://ncdn-y-vmedia-w1.teamcloud.am/vmediavod/Poker_AM_HD.mp4/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/3/MOVIE/995/thumbnail_THUMBNAIL.jpg?etag=83965a17ed698ae00a259ff7b9a5c483_GYB9HmH6N9_1660763759764", Ռոզալի
 https://ncdn-y-vmedia-w1.teamcloud.am/vmediavod/Rosali.mp4/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vYXBpLmZhc3R0di5hbS9hcGkvYXV0aC9nb29nbGUvY2FsbGJhY2siLCJpYXQiOjE3NDExMDIxNjQsIm5iZiI6MTc0MTEwMjE2NSwianRpIjoib2xRQWNRaVVBdEg1V2piWCIsInN1YiI6IjExOTg5IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyIsImRldmljZV9pbmZvIjp7ImJyYW5kIjoiV2ViIEJyb3dzZXIiLCJhcHBfdmVyc2lvbiI6IjEuMC4wIiwiZGF0YSI6eyJicm93c2VyX25hbWUiOiJXZWIgQnJvd3NlciIsImVuZ2luZV9uYW1lIjoiIiwiZW5naW5lX3ZlcnNpb24iOiIiLCJmdWxsX2Jyb3dzZXJfdmVyc2lvbiI6IiIsIm1vYmlsZV9tb2RlbCI6IiIsIm1vYmlsZV92ZW5kb3IiOiIifSwiZGV2aWNlX3R5cGUiOiIiLCJtb2RlbCI6IldlYiBCcm93c2VyIiwic3lzdGVtX25hbWUiOiJXZWIgQnJvd3NlciIsInN5c3RlbV92ZXJzaW9uIjoiIiwidW5pcXVlX2lkIjoiIn19.8GYCTBl8VKVIHjigQ8vHkG_b16d4LHY4f3qMHJkOedA
 
+#EXTINF:-1 tvg-logo="https://ttv2.teamcloud.am/static/vod-data/vod-files/5932/poster.jpg", Ռոզալի 4K
+http://ttv-vb1.teamcloud.am/edgevod/_definst_/smil:his3/Movies/SHARM/Sharm_Rosalie.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/grig3693-lgtm/film-logos/main/sirogorcakic.jpg", Սիրո գործակից
 https://ncdn-y-vmedia-w1.teamcloud.am/vmediavod/Siro_Gorcakic.mp4/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vYXBpLmZhc3R0di5hbS9hcGkvYXV0aC9nb29nbGUvY2FsbGJhY2siLCJpYXQiOjE3NDExMDIxNjQsIm5iZiI6MTc0MTEwMjE2NSwianRpIjoib2xRQWNRaVVBdEg1V2piWCIsInN1YiI6IjExOTg5IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyIsImRldmljZV9pbmZvIjp7ImJyYW5kIjoiV2ViIEJyb3dzZXIiLCJhcHBfdmVyc2lvbiI6IjEuMC4wIiwiZGF0YSI6eyJicm93c2VyX25hbWUiOiJXZWIgQnJvd3NlciIsImVuZ2luZV9uYW1lIjoiIiwiZW5naW5lX3ZlcnNpb24iOiIiLCJmdWxsX2Jyb3dzZXJfdmVyc2lvbiI6IiIsIm1vYmlsZV9tb2RlbCI6IiIsIm1vYmlsZV92ZW5kb3IiOiIifSwiZGV2aWNlX3R5cGUiOiIiLCJtb2RlbCI6IldlYiBCcm93c2VyIiwic3lzdGVtX25hbWUiOiJXZWIgQnJvd3NlciIsInN5c3RlbV92ZXJzaW9uIjoiIiwidW5pcXVlX2lkIjoiIn19.8GYCTBl8VKVIHjigQ8vHkG_b16d4LHY4f3qMHJkOedA
 
@@ -364,8 +367,8 @@ https://cdn.kinodaran.com/MEDIA/39/MOVIE/845/15741/v1/STREAM/DASH/playlist.mpd
 #EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/36/MOVIE/811/thumbnail_THUMBNAIL.jpg", ՕԹԹԿ
 https://rumble.com/hls-vod/L0kBlAAlCsY/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.kinodaran.com/MEDIA/3/MOVIE/409/thumbnail_THUMBNAIL.jpg", Օլիմպիկոս
-https://rumble.com/hls-vod/4yAPloRMWs0/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ttv2.teamcloud.am/static/vod-data/vod-files/5934/poster.jpg", Օլիմպիկոս
+http://ttv-vb1.teamcloud.am/edgevod/_definst_/smil:his3/Movies/SHARM/Sharm_Olympicos.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/grig3693-lgtm/film-logos/main/opapapafhd.png", Օպա Պապա
 https://rumble.com/hls-vod/xIhqxTSO_2A/playlist.m3u8
